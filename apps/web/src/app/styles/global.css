@@ -1,0 +1,29 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #f6f5f0;
+  color: #172e29;
+  font: 16px/1.55 system-ui, sans-serif;
+}
+
+button,
+textarea {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+button:disabled {
+  cursor: default;
+  opacity: .65;
+}
+
+:focus-visible {
+  outline: 3px solid #438b73;
+  outline-offset: 3px;
+}
